@@ -1,0 +1,3 @@
+direction= input("left or right")
+if(direction == "left"):
+    printO("dragon killed")

@@ -1,0 +1,16 @@
+list= ["ABC", "Dunno", "Once A Day","Soulmate"]
+newSong = input("Name new song: ")
+newSong.strip().title()
+list.append(newSong)
+len(list)
+list.insert(0, "Wasting Time")
+list.pop(0)
+del(list[1])
+sorted()
+list.sort
+list.reverse
+print({list}[1])
+for song in list:
+    print(list[1])
+for i in range:
+    (len(list))

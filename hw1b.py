@@ -12,10 +12,13 @@ famousPerson= Tom Brady
 message= Hello famousPerson \n would you like to learn about trading cards \t today?"
 print (famousPerson)
 strip()
+lstrip()
+rstrip()
 fileName= 'python_notes.txt'
 removesuffix()
-print(10+1)
-print (15-4)
-print (1*11)
-print (22//2)
+print("famousPerson once said When you lose talk little, when you win talk less")
+message="famousPerson once said \"When you lose talk little, when you win talk less"
+filename= 'python_notes.txt'
+Brady=12
+print("I am a big fan of TB Brady")
 

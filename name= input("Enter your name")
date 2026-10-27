@@ -1,0 +1,7 @@
+name= input("Enter your name")
+print(name)
+#if I want input from the user, I can use the input() function. 
+# The input() function allows the user to enter a value, which is then stored in a variable. 
+# In this case, the variable name will store the value entered by the user.
+
+
