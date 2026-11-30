@@ -9,7 +9,7 @@ del(list[1])
 sorted()
 list.sort
 list.reverse
-print({list}[1])
+print([list][1])
 for song in list:
     print(list[1])
 for i in range:

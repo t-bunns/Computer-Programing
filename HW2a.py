@@ -7,6 +7,7 @@ print(myList)
 print (len(myList))
 print(myList[2])
 list=["hello" , (10*10)]
+
 print(list)
 list1= ["pumpkin", "Halloween", "Jack O lantern"]
 list2= ["Christmas", "Holiday", "New Year"]

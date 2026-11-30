@@ -26,3 +26,9 @@ elif age < 65:
     print("The person is an adult")
 else:
     print("The person is an elder")
+
+usernames = ['admin', "tyler", "james", "michael", 'sarah']
+if "admin" in usernames:
+    print("Hello admin, would you like to see a status report?")
+else:
+    print("Hello user, thank you for logging in again.")

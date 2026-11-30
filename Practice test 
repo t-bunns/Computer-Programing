@@ -1,0 +1,16 @@
+#1.
+dinner_group= input("Enter the number of people in your dinner group")
+if dinner_group > 8:
+    print("You will have to wait for a table.")
+elif dinner_group != int(dinner_group):
+    print("That number does not make sense")
+else:
+    print("Your table is ready")
+multiple_of_10= input("Enter a number")
+if multiple_of_10 != int(multiple_of_10):
+    print("That is not a multiple of 10")
+elif multiple_of_10 % 10 == 0:
+    print("That is a multiple of 10")
+else:
+    print("That is not a multiple of 10")
+pizza_toppings= (input("Enter a topping, to stop enter quit"))
