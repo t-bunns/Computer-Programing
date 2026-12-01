@@ -15,31 +15,30 @@ else:
 #2
 number = int(input("Enter a number: "))
 
-if number != int(number):
-    print("That is not a multiple of 10")
-elif number % 10 == 0:
+
+if number % 10 == 0:
     print("That is a multiple of 10")
 else:
     print("That is not a multiple of 10")
 
 #3
-pizza_toppings= (input("Enter a topping, enter quit to stop"))
+pizza_toppings= (input("Enter a topping, enter quit to stop. "))
 while pizza_toppings != "quit":
     print(f"You just added a {pizza_toppings}")
-    pizza_toppings= input("Enter a pizza topping")
-
+    pizza_toppings= (input("Enter a topping, enter quit to stop. "))
 
 #4
-while age != "Stop":
+age = int(input("Enter your age: "))
+while age < 0:
+    print("Invalid age")
     age = int(input("Enter your age: "))
-    if age < 0:
-        print("Invalid age")
-    elif age < 3:
-        print("Your ticket is free")
-    elif age >= 3 and age < 12:
-        print("Your ticket is $10.")
-    else:
-        print("Your ticket is $15.")
+
+if age < 3:
+    print("Your ticket is free")
+elif age < 12:
+    print("Your ticket is $10.")
+else:
+    print("Your ticket is $15.")
 
 #5
 finished_sandwiches = []

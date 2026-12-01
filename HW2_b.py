@@ -32,3 +32,23 @@ if "admin" in usernames:
     print("Hello admin, would you like to see a status report?")
 else:
     print("Hello user, thank you for logging in again.")
+
+
+current_users = ['tyler', 'james', 'michael', 'sarah', 'admin']
+new_users = ['tyler', 'james', 'michael', 'sarah', 'admin', 'john', 'jane']
+for new_user in new_users:
+    if new_user in current_users:
+        print(f"Sorry, the username '{new_user}' is already taken. Please enter a new username.")
+    else:
+        print(f"The username '{new_user}' is available.")
+numbers = list(range(1, 10))
+for number in numbers:
+    if number == 1:
+        print(f"{number}st")
+    elif number == 2:
+        print(f"{number}nd")
+    elif number == 3:
+        print(f"{number}rd")
+    else:
+        print(f"{number}th")
+    
